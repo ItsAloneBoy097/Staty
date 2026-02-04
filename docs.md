@@ -4,6 +4,8 @@ Image Generation
 curl 'https://gen.pollinations.ai/image/a%20cat?model=flux' \
   -H 'Authorization: Bearer YOUR_API_KEY'
 
+  call: https://gen.pollinations.ai/image/models to know all models
+
 /image/{prompt}​Copy link
 Generate an image or video from a text prompt.
 
